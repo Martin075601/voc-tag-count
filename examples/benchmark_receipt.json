@@ -1,0 +1,68 @@
+{
+  "dataset": "public_dog_bowl_80_reviews.csv",
+  "total_reviews": 80,
+  "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+  "provider": "mlx",
+  "naive_elapsed_sec": 40.5,
+  "pipeline_elapsed_sec": 467.0,
+  "naive_raw_response": "```json\n{\n  \"percentages\": {\n    \"size_capacity\": 45,\n    \"durability_quality\": 23,\n    \"slip_tipping\": 13,\n    \"cleaning_odor\": 10,\n    \"design_usability\": 5,\n    \"shipping_other\": 4\n  },\n  \"claimed_total_reviews_read\": 80,\n  \"top_takeaway\": \"Size and capacity issues are the primary complaints, followed by durability and quality concerns.\"\n}\n```",
+  "naive_claimed_total": 80,
+  "naive_sum_pct": 100.0,
+  "max_abs_drift_pp": 17.5,
+  "comparison": [
+    {
+      "issue_tag": "durability_quality",
+      "label_zh": "质量 / 耐咬破损",
+      "label_en": "Durability & Build Quality",
+      "naive_pct": 23.0,
+      "real_count": 28,
+      "real_pct": 35.0,
+      "drift_pp": -12.0
+    },
+    {
+      "issue_tag": "size_capacity",
+      "label_zh": "尺码 / 容量不符",
+      "label_en": "Size & Capacity Mismatch",
+      "naive_pct": 45.0,
+      "real_count": 25,
+      "real_pct": 31.2,
+      "drift_pp": 13.8
+    },
+    {
+      "issue_tag": "design_usability",
+      "label_zh": "结构设计 / 狗狗拒用",
+      "label_en": "Design & Usability",
+      "naive_pct": 5.0,
+      "real_count": 18,
+      "real_pct": 22.5,
+      "drift_pp": -17.5
+    },
+    {
+      "issue_tag": "cleaning_odor",
+      "label_zh": "清洗难 / 异味发霉",
+      "label_en": "Cleaning, Odor & Mold",
+      "naive_pct": 10.0,
+      "real_count": 4,
+      "real_pct": 5.0,
+      "drift_pp": 5.0
+    },
+    {
+      "issue_tag": "slip_tipping",
+      "label_zh": "防滑位移 / 打翻漏水",
+      "label_en": "Slipping, Tipping & Spills",
+      "naive_pct": 13.0,
+      "real_count": 3,
+      "real_pct": 3.8,
+      "drift_pp": 9.2
+    },
+    {
+      "issue_tag": "shipping_other",
+      "label_zh": "物流破损 / 发错 / 其他",
+      "label_en": "Shipping & Other",
+      "naive_pct": 4.0,
+      "real_count": 2,
+      "real_pct": 2.5,
+      "drift_pp": 1.5
+    }
+  ]
+}

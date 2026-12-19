@@ -1,0 +1,7 @@
+issue_tag,label_zh,label_en,count,share_pct,one_star_count,one_star_pct,sample_row_ids
+durability_quality,质量 / 耐咬破损,Durability & Build Quality,28,35.0,12,42.9,"R-005, R-006, R-007, R-011, R-015"
+size_capacity,尺码 / 容量不符,Size & Capacity Mismatch,25,31.2,7,28.0,"R-001, R-002, R-003, R-004, R-009"
+design_usability,结构设计 / 狗狗拒用,Design & Usability,18,22.5,5,27.8,"R-008, R-012, R-016, R-023, R-027"
+cleaning_odor,清洗难 / 异味发霉,"Cleaning, Odor & Mold",4,5.0,1,25.0,"R-043, R-059, R-064, R-069"
+slip_tipping,防滑位移 / 打翻漏水,"Slipping, Tipping & Spills",3,3.8,0,0.0,"R-046, R-048, R-075"
+shipping_other,物流破损 / 发错 / 其他,Shipping & Other,2,2.5,0,0.0,"R-022, R-036"
