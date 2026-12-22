@@ -4,6 +4,8 @@
 
 > **中文简介**：别再把几十上百条竞品差评直接贴给大模型问「各类痛点各占多少百分比」了。这套免费开源本地工具把**「AI 逐条打标（强校验行号、严禁算数）」**与**「Python / 表格确定性计数 + 离线交互看板」**彻底拆开，支持本机 Apple Silicon MLX / Ollama 免费离线跑，也支持任意 OpenAI 兼容接口。
 
+**Video walkthrough**: [YouTube](https://www.youtube.com/watch?v=egwKlY-CNUo) (English) · [Bilibili](https://www.bilibili.com/video/BV14ZULzbE3E/) (中文) · More on [X](https://x.com/MartinCat754)
+
 ## Real Benchmark Receipt (80 Public 1–3★ Dog Bowl Reviews)
 
 Same 80 real public reviews from [`McAuley-Lab/Amazon-Reviews-2023`](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023) (`Pet_Supplies`), same local model (`mlx-community/Qwen2.5-7B-Instruct-4bit`):
