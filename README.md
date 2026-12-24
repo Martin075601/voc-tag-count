@@ -1,5 +1,12 @@
 # VOC Tag-Then-Count
 
+> **Moved / 已迁移 (2026-12-24):** This project has been consolidated into the unified open-source Amazon seller tools monorepo:
+> - Source: https://github.com/Martin075601/amazon-seller-tools/tree/main/voc-tag-count
+> - Tools hub: https://martin075601.github.io/amazon-seller-tools/
+>
+> This repository is archived and read-only. Please use the monorepo for updates.
+
+
 **Stop asking LLMs to guess review percentages.** Separate semantic tagging (AI) from exact counting (deterministic Python / spreadsheets) — 100% free & local on Apple Silicon (`mlx-lm`), Ollama, or any OpenAI-compatible API.
 
 > **中文简介**：别再把几十上百条竞品差评直接贴给大模型问「各类痛点各占多少百分比」了。这套免费开源本地工具把**「AI 逐条打标（强校验行号、严禁算数）」**与**「Python / 表格确定性计数 + 离线交互看板」**彻底拆开，支持本机 Apple Silicon MLX / Ollama 免费离线跑，也支持任意 OpenAI 兼容接口。
